@@ -1,0 +1,508 @@
+body {
+	margin: 0;
+	padding: 0;
+	font-family: "Arial Narrow", Arial, sans-serif;
+}
+
+:root {
+	--rojo: #a63c24;
+	--naranja: #e79d19;
+	--verde: #3d734a;
+}
+
+.superior {
+	width: 100%;
+	height: 2.3rem;
+	background-color: var(--rojo);
+	display: flex;
+	align-items: center;
+}
+
+.superior nav {
+	display: flex;
+	justify-content: space-evenly;
+	width: 100%;
+	padding: 0 20%;
+}
+
+.superior a {
+	color: white;
+	text-decoration: none;
+}
+
+.inferior-contenedor {
+	height: 8rem;
+	background-color: rgb(255, 255, 255);
+}
+
+.inferior {
+	display: flex;
+	align-items: center;
+	justify-content: space-evenly;
+	padding: 0 10rem;
+}
+
+.inferior .linea {
+	width: 1px;
+	height: 5rem;
+	background-color: black;
+}
+
+.inferior p {
+	font-size: 2rem;
+	margin-top: 3.5rem;
+}
+
+.inferior input {
+	width: 30rem;
+	height: 2rem;
+}
+
+.inferior-left {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+}
+
+.menu {
+	width: 100%;
+	height: 3rem;
+	background-color: var(--naranja);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.menu ul {
+	display: flex;
+	gap: 3rem;
+}
+
+.menu a {
+	color: white;
+	text-decoration: none;
+}
+
+.banner-contenedor {
+	width: 100%;
+}
+
+.banner-contenedor img {
+	width: 100%;
+}
+
+.busquedacarrera-contenedor {
+	width: 100%;
+	height: 10rem;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.busquedacarrera {
+	background-color: var(--naranja);
+	width: calc(100% / 1.5);
+	height: 7rem;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 10px;
+}
+
+.busquedacarrera form {
+	display: flex;
+	gap: 1rem;
+}
+
+.busquedacarrera #busquedaprograma,
+#selfacultad,
+#seltipformacion,
+#selsede,
+button {
+	height: 3rem;
+	width: 11rem;
+	border: none;
+	text-align: center;
+	border-radius: 5px;
+}
+
+.busquedacarrera button {
+	width: 5rem;
+	font-weight: 600;
+	background-color: var(--naranja);
+	box-shadow: 0 0 3px #926311;
+	transition: background-color 1s ease;
+}
+
+.busquedacarrera button:hover {
+	background-color: #ffcc00;
+}
+
+#busquedaprograma {
+	margin-right: 1rem;
+}
+
+.busquedacarrera option {
+	text-align: left;
+}
+
+.infomedio {
+	width: 100%;
+	height: 560px;
+	overflow: hidden;
+}
+
+.fondo-infomedio {
+	background-image: url(../images/fondo_cards/fondo-cartelera.jpg);
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	display: flex;
+	justify-content: space-around;
+	padding: 1rem 0;
+}
+
+.cartelera,
+.calendarioeventos {
+	width: 460px;
+	height: 380px;
+	border-radius: 1rem;
+	padding: 0 1rem;
+}
+
+.cartelera {
+	background-color: white;
+}
+
+.cartelera h2 {
+	color: var(--rojo);
+	margin-bottom: 3rem;
+}
+
+.cartelera a {
+	text-decoration: none;
+	color: black;
+}
+
+.cartelera ul li {
+	margin-top: 0.5rem;
+}
+
+.imgcartelera {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 1rem;
+}
+.imgcartelera img {
+	width: 8.6rem;
+}
+
+.cartelera button {
+	background-color: var(--naranja);
+	border: none;
+	border-radius: 5px;
+	font-weight: 600;
+	width: 8rem;
+	margin-bottom: 1rem;
+}
+
+.calendarioeventos h2 {
+	color: var(--verde);
+}
+
+.calendarioeventos p {
+	color: var(--rojo);
+}
+
+.eventos {
+	background-color: rgb(255, 255, 255);
+	margin-top: -9rem;
+	padding: 1rem;
+}
+
+.eventos .card {
+	width: 25rem;
+	height: 10rem;
+	background-color: white;
+	box-shadow: 0 0 0.5rem rgb(128, 128, 128, 0.5);
+	border-radius: 1rem;
+	padding-left: 0.5rem;
+	display: flex;
+}
+
+.text-eventos {
+	padding-left: 2rem;
+	margin-bottom: 2rem;
+}
+
+.text-eventos h2 {
+	color: var(--verde);
+	font-weight: 700;
+	font-size: 2rem;
+}
+
+.text-eventos p {
+	color: var(--rojo);
+	font-weight: 700;
+	font-size: 1.5rem;
+}
+
+.card-contenedor {
+	padding: 0 2rem;
+	display: flex;
+	justify-content: space-around;
+}
+
+.card .esquina {
+	background-color: black;
+	color: white;
+	width: 5.2rem;
+	height: 3rem;
+	display: flex;
+	align-items: center;
+	text-align: center;
+	justify-content: center;
+	border-radius: 1rem 0 1rem 0;
+	font-weight: 700;
+}
+
+.prueb1 {
+	position: relative;
+	display: flex;
+	justify-content: right;
+	align-items: end;
+}
+
+.prueb2 {
+	padding-left: 1rem;
+}
+
+.card h3 {
+	color: var(--rojo);
+	margin-right: -1rem;
+}
+.bannersinferior {
+	display: flex;
+	margin-top: 2rem;
+}
+
+.bannersinferior img {
+	width: calc(100vw / 2);
+}
+
+.convocatorias h2 span {
+	color: var(--rojo);
+}
+
+.convocatorias h2 {
+	font-size: 3rem;
+}
+.convocatoriacards {
+	display: grid;
+	grid-template-columns: repeat(3, auto);
+	gap: 1rem;
+}
+
+.cardconvcontent {
+	background-color: var(--rojo);
+	width: 20rem;
+	height: 7rem;
+	border-radius: 0.4rem;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+}
+
+.contentcolumns {
+	display: flex;
+}
+
+.convocatorias {
+	padding: 5rem 3rem;
+}
+
+.frutamadre {
+	display: flex;
+	gap: 2rem;
+}
+.convocatoriaend {
+	display: flex;
+	gap: 2rem;
+}
+
+.convocatoriaend button {
+	background-color: var(--rojo);
+	color: white;
+	font-weight: 700;
+	border: none;
+}
+
+.aver {
+	margin-top: 2rem;
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+}
+
+.cardconvcontent a,
+.cardconvcontent p {
+	color: white;
+	text-decoration: none;
+}
+.cardconvcontent a {
+	font-weight: 700;
+}
+
+.convocatoriaend p {
+	color: black;
+}
+
+.tipeducacion {
+	display: flex;
+	justify-content: space-around;
+	padding: 0 2rem;
+}
+
+.fondobt {
+	background-color: var(--naranja);
+	height: 3rem;
+	border-radius: 4px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.elfondoese {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+}
+
+.fondobt p {
+	color: black;
+	font-weight: 700;
+}
+
+.slider-contenedor {
+	display: flex;
+	width: 100%;
+	justify-content: center;
+	margin: 2rem 0;
+}
+
+.slider-contenedor img {
+	width: 5rem;
+}
+
+.slider {
+	display: flex;
+	align-items: center;
+	gap: 2rem;
+}
+
+.linieabanner {
+	height: 2rem;
+	width: 100%;
+	background-image: url(../images/fondo_cards/fondo-certificacion.png);
+}
+
+footer {
+	background-color: #171717;
+}
+
+footer h4,
+footer h4 a {
+	color: var(--naranja);
+	font-weight: 700;
+	font-size: 1.2rem;
+}
+
+footer p,
+footer a {
+	color: white;
+	text-decoration: none;
+	font-size: 1rem;
+	line-height: 1.4rem;
+}
+
+footer a:hover {
+	color: var(--naranja);
+	font-size: 1.15rem;
+}
+footer h4 a:hover {
+	font-size: 1.45rem;
+}
+.contentdatosfooter {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	padding: 0 4rem;
+	width: 60rem;
+	gap: 5rem;
+}
+
+.contenedorfooter {
+	display: flex;
+	justify-content: center;
+}
+
+.logoudec {
+	width: 100%;
+}
+
+.logopse {
+	width: 100%;
+}
+
+.logogov {
+	width: 60%;
+}
+
+.logosooter {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 2rem;
+}
+
+#email {
+	font-size: 1rem;
+}
+
+.fa-brands,
+.fa-solid {
+	color: var(--naranja);
+	font-size: 1.4rem;
+}
+
+.iconsredes {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	row-gap: 1rem;
+	margin-bottom: 1rem;
+}
+
+.medfooter {
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	padding-top: 2rem;
+	margin-bottom: 5rem;
+}
+
+.medfooter a {
+	color: rgb(128, 128, 128);
+}
+
+.endfooter {
+	padding: 1rem;
+	display: flex;
+	justify-content: space-around;
+}
+
+.endfooter p {
+	font-size: 0.8rem;
+	color: rgb(155, 155, 155);
+	font-weight: 700;
+}
